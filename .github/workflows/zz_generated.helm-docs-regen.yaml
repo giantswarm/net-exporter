@@ -2,7 +2,7 @@
 #
 #    devctl
 #
-#    https://github.com/giantswarm/devctl/blob/94f140ade1dcd00efd77282aa6806d83c0f17a35/pkg/gen/input/workflows/internal/file/helm-docs-regen.yaml.template
+#    https://github.com/giantswarm/devctl/blob/c977798756bef9a735d31630cdfdde0352e7bf55/pkg/gen/input/workflows/internal/file/helm-docs-regen.yaml.template
 #
 # Regenerates the files the generated pre-commit hooks derive from a chart's
 # values.yaml -- the helm-docs README and values.schema.json -- on Renovate and
@@ -121,7 +121,7 @@ jobs:
     steps:
       - name: Generate the giantswarm-release token
         id: release-token
-        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           client-id: ${{ secrets.RELEASE_BOT_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_BOT_PRIVATE_KEY }}
