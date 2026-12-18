@@ -23,6 +23,6 @@ spec:
     kind: DaemonSet
     name: {{ .Values.name }}
   updatePolicy:
-    updateMode: Auto
+    updateMode: Recreate
 {{ end }}
 {{ end }}
